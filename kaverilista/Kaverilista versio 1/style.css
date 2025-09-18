@@ -1,0 +1,65 @@
+body {
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    text-align: left;
+}
+
+.container {
+    max-width: 400px;
+    margin: 0;
+}
+
+input[type="text"] {
+    padding: 10px;
+    font-size: 16px;
+    margin-bottom: 10px;
+}
+  
+button {
+    padding: 10px 20px;
+    font-size: 16px;
+    margin-left: 10px;
+    color: black;
+    border-color: black;
+    border-radius: 4px;
+}
+  
+ul {
+    list-style-type: none;
+    padding: 0;
+    text-align: left;
+}
+  
+li {
+    background: lightgray;
+    margin: 5px;
+    padding: 10px;
+    width: 200px;
+    border-radius: 5px;
+}
+  
+#result {
+    margin-top: 20px;
+}
+
+
+
+.painikkeet {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.painikejärjestys {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+}
+
+.painikejärjestys input[type="text"] {
+  width: 200px;
+}
+
+.painikejärjestys button {
+  white-space: nowrap;
+}
